@@ -1,1 +1,7 @@
-Welcome to the jblinktree wiki!
+# jblinktree
+
+Easy to use b-link tree implementations.
+B-link tree is thread safe map. 
+Implementations is based on "Efficient Locking for Concurrent Operations on B-Trees" 
+written by Philip L. Lehman and S. Bing Yao at 1981.
+
