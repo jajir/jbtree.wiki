@@ -18,3 +18,10 @@ Here is unsorted list of tasks:
 * delete operation
 * contains operation
 * leaf node maybe could hold one key, value pair more in P0 and max value places.
+* create fluent API and builder
+* split test to integration and junit
+* add line coverage report
+
+## Done
+* add license headers to files and check it at maven level
+
