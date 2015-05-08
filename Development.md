@@ -18,3 +18,8 @@ Before releasing run all integration test:
 mvn test -P integration
 ```
 
+## Tree terminology
+
+![Tree image](https://raw.githubusercontent.com/jajir/jblinktree/master/src/images/tree.gif)
+
+In a tree green nodes are leaves, yellow nodes are non-leaves and blue one is root node.
