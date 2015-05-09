@@ -3,6 +3,5 @@
 Currently tree could be initialized in a following way:
 
 ```Java
-NodeStore nodeStore = new NodeStoreImpl();
-tree = new Tree(2, nodeStore);
+JbTree tree = TreeBuilder.builder().setL(2).build();
 ```
