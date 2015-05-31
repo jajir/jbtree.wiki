@@ -3,6 +3,7 @@
 Here is unsorted list of tasks:
 
 * add generic to tree, for example tree<K,V>
+* increase junit test line coverage at 80%
 * define own data types, that could be used as keys and values
 * key should be any comparable data type with fixed length.
 * value should by any data type with fixed length 4 bytes. 
@@ -12,8 +13,11 @@ Here is unsorted list of tasks:
   * developer guide
   * how to release
   * detail design
+* make delete operation thread safe
+* try to prove thread save (for example with http://babelfish.arc.nasa.gov/trac/jpf)
 
 ## Done
+* make insert operation thread safe 
 * add license headers to files and check it at maven level
 * split test to integration and junit
 * add line coverage report
