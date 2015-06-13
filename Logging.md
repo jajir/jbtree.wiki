@@ -1,5 +1,8 @@
 # Logging
 
+In main library there is no logging and no logging configuration.
+
+### JUnit test logging
 Library logging is based on [SLF4J](http://www.slf4j.org/) library.
 Library doesn't contains any specific logging configuration. 
 If there is need of extra logging it could be configured in file 'log4j.properties' like this:
