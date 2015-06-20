@@ -9,6 +9,6 @@ written by Philip L. Lehman and S. Bing Yao at 1981.
 
 original Lehman and Yao algorithm doesn't solve some problems:
 
-* how to split root node, when new value is inserted
-* what to do with leaf nodes without key, value pairs
+1. how to split root node, when is full and new value should be inserted
+2. what to do with leaf nodes without key, value pairs
 
