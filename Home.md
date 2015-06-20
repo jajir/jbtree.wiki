@@ -5,3 +5,10 @@ B-link tree is thread safe map.
 Implementations is based on "Efficient Locking for Concurrent Operations on B-Trees" 
 written by Philip L. Lehman and S. Bing Yao at 1981.
 
+## Original algorithm problems
+
+original Lehman and Yao algorithm doesn't solve some problems:
+
+* how to split root node, when new value is inserted
+* what to do with leaf nodes without key, value pairs
+
