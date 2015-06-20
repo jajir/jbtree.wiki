@@ -23,3 +23,6 @@ Root node is split like any other nodes. Only is necessary to make sure that onl
 
 Easies approach is to split last node in stack and than finish operation. Both parts of node will be reachable. One only by link pointer. Tree will remain consistent.
 
+## Node data structure
+
+data structure proposed in original L&Y paper is not sufficient. Node should persist it's state in array. First cell of contains some special value when it's leaf node when it's non-leaf node than it contains pointer to child node. When non-leaf node is empty there should be null. It's cause some problem when primitives are used.
