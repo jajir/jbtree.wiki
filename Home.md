@@ -19,6 +19,8 @@ Root node is split like any other nodes. Only is necessary to make sure that onl
 
 ### 2) empty nodes
 
+Leaf and non-leaf nodes are left in tree. When some vale is removed from leaf-node this leaf node is not deleted. It's because algorithm is based on same order of locking of nodes. From left to right. In case of deleting node link pointer from previous should be changed. This can't be done without locking it and this node is on right side from empty one.
+
 ### 3) invalid stack
 
 Easies approach is to split last node in stack and than finish operation. Both parts of node will be reachable. One only by link pointer. Tree will remain consistent.
