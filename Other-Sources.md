@@ -4,3 +4,6 @@ In [readme file](https://github.com/postgres/postgres/blob/master/src/backend/ac
 
 #### [MapDB Project](http://www.mapdb.org/)
 In memory database based in fast implementation of HashMap.
+
+#### Github markdown specification
+https://help.github.com/articles/markdown-basics/
