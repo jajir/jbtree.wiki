@@ -20,7 +20,7 @@ mvn test -P integration
 
 ## Tree terminology
 
-![Tree image](https://raw.githubusercontent.com/jajir/jblinktree/master/src/images/tree.gif)
+![Tree image](https://raw.githubusercontent.com/jajir/jblinktree/master/jbtree/src/images/tree.gif)
 
 In a tree green nodes are leaves, yellow nodes are non-leaves and blue one is root node.
 
@@ -28,4 +28,4 @@ In a tree green nodes are leaves, yellow nodes are non-leaves and blue one is ro
 
 In many cases is useful to see state of tree. Following tree was created by grapgviz from tree.
 
-![Tree example image](https://raw.githubusercontent.com/jajir/jblinktree/master/src/images/simple-tree.png)
+![Tree example image](https://raw.githubusercontent.com/jajir/jblinktree/master/jbtree/src/images/simple-tree.png)
