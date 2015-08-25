@@ -29,3 +29,18 @@ In a tree green nodes are leaves, yellow nodes are non-leaves and blue one is ro
 In many cases is useful to see state of tree. Following tree was created by grapgviz from tree.
 
 ![Tree example image](https://raw.githubusercontent.com/jajir/jblinktree/master/jbtree/src/images/simple-tree.png)
+
+## How to create tree image
+
+### Generate .dot file
+Following code example create tree with special exception handling. When exception occurs exception handler save all nodes state to file "./pok.dot".
+```java
+Map<Integer, Integer> tree = TreeBuilder.builder().setL(2).setKeyType(Types.integer())
+		.setValueType(Types.integer()).setTreeWrapper("./pok.dot").build()
+```
+### Generate image from .dot file
+
+Requirement is installed [GraphViz](http://www.graphviz.org/). Following command generate pok.png image from pok.dot file.
+```text
+dot -Tpng pok.dot -o pok.png
+```
