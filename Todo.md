@@ -2,12 +2,7 @@
 
 Here is unsorted list of tasks:
 
-* add generic to tree, for example tree<K,V>
 * increase junit test line coverage at 80%
-* define own data types, that could be used as keys and values
-* key should be any comparable data type with fixed length.
-* value should by any data type with fixed length 4 bytes. 
-* there should be run time message that L parameter 1 is forbidden and 2 is discourage.
 * documentations
   * user guide
   * developer guide
@@ -17,6 +12,10 @@ Here is unsorted list of tasks:
 * try to prove thread save (for example with http://babelfish.arc.nasa.gov/trac/jpf)
 
 ## Done
+* key should be any comparable data type with fixed length.
+* value should by any data type with fixed length 4 bytes. 
+* define own data types, that could be used as keys and values
+* add generic to tree, for example tree<K,V>
 * make insert operation thread safe 
 * add license headers to files and check it at maven level
 * split test to integration and junit
