@@ -8,8 +8,6 @@ Here is unsorted list of tasks:
   * developer guide
   * how to release
   * detail design
-* make delete operation thread safe
-* try to prove thread save (for example with http://babelfish.arc.nasa.gov/trac/jpf)
 
 ## Done
 * key should be any comparable data type with fixed length.
@@ -27,6 +25,8 @@ Here is unsorted list of tasks:
 * node locks should be implemented in store not at node
 * create fluent API and builder
 * junit test proving that tree is thread safe
+* make delete operation thread safe
+* try to prove thread save (with http://babelfish.arc.nasa.gov/trac/jpf)
 
 ##Out of scope
 * add some node persisting to disk
