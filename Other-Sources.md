@@ -7,3 +7,6 @@ In memory database based in fast implementation of HashMap.
 
 #### Github markdown specification
 https://help.github.com/articles/markdown-basics/
+
+### [PalDB](https://github.com/linkedin/PalDB)
+PalDB is an embeddable write-once key-value store written in Java. It's similar to hash map.
