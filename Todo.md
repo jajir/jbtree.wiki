@@ -2,12 +2,15 @@
 
 Here is unsorted list of tasks:
 
-* increase junit test line coverage at 80%
+* increase junit test line coverage at 80%, not important
 * documentations
   * user guide
   * developer guide
   * how to release
   * detail design
+* improve node store implementation (for example: nodeId = chunkId * chunkSize + chunkPosition)
+* boxing/unboxing problem - it limit performance
+* lot of objects are initialised - it limit performance
 
 ## Done
 * key should be any comparable data type with fixed length.
